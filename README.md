@@ -1,36 +1,150 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Abhishek Kumar Jha — Personal Portfolio
 
-## Getting Started
+A modern, responsive personal portfolio website built to showcase my professional journey, technical skills, projects, education, and experience as a software engineering enthusiast.
 
-First, run the development server:
+Designed with a dark aesthetic, subtle violet accents, and a clean user interface.
+
+## ✨ Features
+
+- **Modern UI:** Minimal, dark-themed design with violet accents.
+- **Responsive Design:** Optimized for desktop, tablet, and mobile devices.
+- **Hero Section:** Introduction, professional focus, and quick navigation.
+- **About Me:** Background, interests, and development journey.
+- **Skills & Technologies:** Overview of technical skills and tools.
+- **Featured Projects:** Showcase of personal software development projects.
+- **Professional Experience:** Internship experience and responsibilities.
+- **Education:** Academic background and qualifications.
+- **Contact Section:** Direct email, GitHub, and LinkedIn links.
+- **Resume Download:** Downloadable PDF resume.
+- **SEO Ready:** Metadata, Open Graph information, robots.txt, and sitemap.xml.
+- **Accessibility:** Keyboard navigation, visible focus indicators, and reduced-motion support.
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Next.js 16 | React framework and application architecture |
+| React | Component-based UI development |
+| TypeScript | Type-safe development |
+| Tailwind CSS v4 | Styling and responsive layouts |
+| CSS | Custom animations and visual effects |
+| Git & GitHub | Version control and source management |
+| Vercel | Planned deployment platform |
+
+## 📁 Project Structure
+
+```text
+abhishek-portfolio/
+│
+├── public/
+│   └── resume.pdf
+│
+├── src/
+│   ├── app/
+│   │   ├── globals.css
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   ├── icon.svg
+│   │   ├── robots.ts
+│   │   └── sitemap.ts
+│   │
+│   └── components/
+│       ├── Navbar.tsx
+│       ├── Hero.tsx
+│       ├── HeroVisual.tsx
+│       ├── About.tsx
+│       ├── Skills.tsx
+│       ├── Projects.tsx
+│       ├── Experience.tsx
+│       ├── Education.tsx
+│       ├── Contact.tsx
+│       └── Footer.tsx
+│
+├── package.json
+├── package-lock.json
+├── tsconfig.json
+├── next.config.ts
+└── README.md
+```
+
+## 🚀 Getting Started
+
+Follow these instructions to run the project locally.
+
+### Prerequisites
+
+Make sure you have installed:
+
+- Node.js
+- npm
+- Git
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/AbhishekJha1916/abhishek-portfolio.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd abhishek-portfolio
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### 5. Create a production build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+### 6. Run the production server
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📌 Featured Projects
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The portfolio showcases selected software development projects, including:
 
-## Deploy on Vercel
+- **CURVZ** — E-commerce platform.
+- **Echo** — Real-time chat application.
+- **Harmony** — Music player application.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Visit the Projects section of the portfolio for more information.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 👨‍💻 About Me
+
+I'm Abhishek Kumar Jha, a postgraduate in IC Design & Technology with an undergraduate background in Computer Science and Engineering.
+
+I'm interested in software engineering, full-stack development, modern web technologies, and building practical digital products.
+
+I'm continuously learning, experimenting with new technologies, and improving my engineering skills through hands-on projects.
+
+## 📬 Connect With Me
+
+- **GitHub:** [AbhishekJha1916](https://github.com/AbhishekJha1916)
+- **LinkedIn:** [Abhishek Kumar Jha](https://linkedin.com/in/thisisabhishekjha)
+- **Email:** [akjha418@gmail.com](mailto:akjha418@gmail.com)
+
+## 📄 License
+
+This project is currently maintained as a personal portfolio. Please contact me before reusing its content, branding, or design assets.
+
+---
+
+**Built with curiosity, creativity, and a passion for software engineering.**
